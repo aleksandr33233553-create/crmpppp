@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Red",
+    "color": "FF0000",
+    "dopname": "",
+    "maxonline": 50,
+    "online": 0,
+    "ip": "2.152.87.14",
+    "port": 7795,
+    "id": 0
+  }
+]
